@@ -8,6 +8,8 @@ description: "Record the items that you use or sell during an intervention, and 
 
 The **Items** page lists the products linked to an intervention, with their number and their total price. A label on each item compares what you used with what was planned. You add items from the **Catalogue**, or by scanning their barcode.
 
+This topic covers the Redesigned Items (Article) Module in NFS Mobile.
+
 ## Before you begin
 
 * The intervention is in progress. See [Start an Intervention](start-an-intervention.md#open-the-intervention).
