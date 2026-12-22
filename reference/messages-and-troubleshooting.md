@@ -68,6 +68,8 @@ The app displays messages when a step is blocked, when it is working, and when t
 | Message | What it means | What to do |
 | ------- | ------------- | ---------- |
 | **No results found** | No report matches what you typed. | Type another part of the name. See [Add and Delete a Report During an Intervention](../intervention/add-a-report.md). |
+| **No items match your search. Please refine your search criteria.** | No item of the catalogue matches the search or the families filter. | Change the search text, or tap **Show all** in the families filter. See [Add Items to an Intervention](../intervention/add-items-to-an-intervention.md). |
+| **Loading products** | The catalogue is loading. | Wait. See [Add Items to an Intervention](../intervention/add-items-to-an-intervention.md). |
 
 ## When a screen does not look as it should
 

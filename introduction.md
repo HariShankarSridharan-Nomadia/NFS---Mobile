@@ -157,6 +157,8 @@ See also [Items and Prices](intervention/items-and-prices.md).
 | ------------ | ----- |
 | Record the items that I used | [Add Items to an Intervention](intervention/add-items-to-an-intervention.md) |
 | Check the stock and the price of an item | [View the Details of an Item](intervention/view-item-details.md) |
+| Add an item from the catalog, or by scanning its barcode | [Add Items to an Intervention](intervention/add-items-to-an-intervention.md) |
+| Compare the items used with the planned quantities | [Add Items to an Intervention](intervention/add-items-to-an-intervention.md) |
 | See or edit the extra fields of an item | [View and Edit the Extra Fields of an Item](intervention/edit-extra-item-fields.md) |
 | Fill in the mandatory fields of an item, or choose a value in a list | [Mandatory Fields and Drop-Down Lists on Items](intervention/mandatory-and-list-item-fields.md) |
 | Scan a serial number | [Scan or Enter a Serial Number](intervention/scan-a-serial-number.md) |

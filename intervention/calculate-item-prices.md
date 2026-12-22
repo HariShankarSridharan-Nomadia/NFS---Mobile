@@ -11,69 +11,37 @@ The **Items** page can calculate a price for each item in two ways:
 * From the **product catalog**: the app multiplies the unit price of each product by its quantity.
 * From a **custom external service**: the app sends the items to a web address that your company defines, and gets the prices back. For each item, the service now returns the price without tax, the tax amount and the price with tax, and for the intervention the tax rate and the total. Before, it returned only the total.
 
-The calculation no longer starts by itself when you open the intervention. It starts only when you tap the calculator button.
-
 ## Before you begin
 
-* The intervention is in progress. The calculator button appears once you start it. See [Start an Intervention](start-an-intervention.md).
+* The intervention is in progress. See [Start an Intervention](start-an-intervention.md).
 * The intervention has items. See [Add Items to an Intervention](add-items-to-an-intervention.md).
 * Your administrator has set up the price calculation. See [Price Calculation Setup](../configuration/price-calculation-setup.md).
 
 ## Open the items
 
 1. On the **Intervention** page, tap **Items**.
-2. The **Articles** page lists the items, with the number of articles and the total price at the top.
+2. The **Items** page lists the items. **Items** and **Total price** are shown at the top, and they update as you change the quantities.
 
-<figure><img src="../.gitbook/assets/nfs-mobile-price-articles.png" alt="Articles page" width="300"><figcaption><p>Articles page of an intervention in progress</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-list-status.png" alt="Items page with the total price" width="300"><figcaption><p>Items page with the total price</p></figcaption></figure>
 
 ## Calculate the price
 
-1. At the bottom of the screen, tap the calculator button.
-2. Wait while **Calculating the price** is displayed. The app sends the request to your price service.
+1. At the top right of the **Items** page, tap the receipt button.
+2. The **Result** opens. For each item, it shows the quantity, the name and the price.
 
-<figure><img src="../.gitbook/assets/nfs-mobile-price-calculating.png" alt="Calculating the price" width="300"><figcaption><p>Calculating the price</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-result.png" alt="Result with the price of each item" width="300"><figcaption><p>Result with the price of each item</p></figcaption></figure>
 
-3. The **Result** page opens. For each item, it shows the quantity, the name, and the prices: the price without tax (**HT**), the tax (**TVA**) and the price with tax (**TTC**). The labels follow the language of your device.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result.png" alt="Result page" width="300"><figcaption><p>Result page with the detail of each item</p></figcaption></figure>
-
-At the bottom of the page, check:
+At the bottom, check:
 
 | Field | Description |
 | ----- | ----------- |
-| **TVA** | The tax rate, for example **20 %**. |
-| **Number of articles** | The total number of articles, for example **12**. |
-| **Price total** | The total price with tax. |
+| **VAT** | The tax. **--** means that no tax amount is given. |
+| **Number of items** | The total number of items, for example **21**. |
+| **Total price** | The total price, for example **€2,227.00**. |
 
-4. Tap **Close** to return to the **Articles** page. The total price is displayed at the top.
+3. Tap **Close** to return to the **Items** page.
 
-## Recalculate after a change
-
-When you change the items, the price that you calculated is no longer valid, and the app shows it struck out.
-
-1. Add or remove items, or change a quantity.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-invalid.png" alt="Price struck out" width="300"><figcaption><p>The price is struck out after a change</p></figcaption></figure>
-
-2. Tap the calculator button again.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result-two.png" alt="New result" width="300"><figcaption><p>New result with 13 articles</p></figcaption></figure>
-
-3. To add an item that was not planned, tap the cart button, filter by product family, and choose the product. See [Add Items to an Intervention](add-items-to-an-intervention.md#search-the-catalog).
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-families.png" alt="Product families" width="300"><figcaption><p>Product families</p></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-catalogue-loading.png" alt="Loading the products" width="300"><figcaption><p>Loading the products</p></figcaption></figure>
-
-4. Tap the calculator button once more. In the example, the intervention planned 12 articles, and the technician added two, so the result shows 14 articles.
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-articles-added.png" alt="Items added" width="300"><figcaption><p>Items added to the intervention</p></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/nfs-mobile-price-result-fourteen.png" alt="Result with 14 articles" width="300"><figcaption><p>Result with 14 articles</p></figcaption></figure>
-
-{% hint style="warning" %}
-If you finish the intervention with a struck-out price, the app does not send any price to NFS, because the price is not valid. Always recalculate after a change, and before you finish.
-{% endhint %}
+<!-- REVIEW: confirm how the custom price service works with the new Items page (tax detail, and whether a struck-out price still exists). -->
 
 ## Finish the intervention
 

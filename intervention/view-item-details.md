@@ -6,7 +6,7 @@ description: "Open the product sheet of an item to check its stock, its referenc
 
 ## Overview
 
-The **Details** page, also called the product sheet, shows the information of an item of the intervention: its photo, its stock, its references, its unit price and its description. The page was redesigned: the stock and the details are now displayed one under the other, and the quantity is chosen in a bar at the bottom of the screen.
+The **Item details** page, also called the product sheet, shows the photo, availability, price, stock, references and description of an item. You can also set its quantity and link a barcode to it.
 
 ## Before you begin
 
@@ -14,47 +14,40 @@ The **Details** page, also called the product sheet, shows the information of an
 
 ## Open the details of an item
 
-1. On the **Items** page, tap the name of an item, or its photo, for example **Classic Water Boiler**.
-2. The **Details** page opens.
+1. On the **Items** page or in the **Catalogue**, tap the name or the photo of an item.
+2. The **Item details** page opens.
 
-{% hint style="info" %}
-Tap the name or the photo of the item to open its details. Tapping the plus or minus buttons, or the quantity next to them, does not open the details. See [Change the quantities](add-items-to-an-intervention.md#change-the-quantities).
-{% endhint %}
-
-<figure><img src="../.gitbook/assets/nfs-mobile-item-details-redesigned.png" alt="Details page of an item" width="300"><figcaption><p>Details page of an item</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-details-unplanned.png" alt="Item details of an unplanned item" width="300"><figcaption><p>Item details of an item that is out of stock</p></figcaption></figure>
 
 ## Read the details of an item
 
-The page shows, from top to bottom:
+| Information | Description |
+| ----------- | ----------- |
+| **Available** or **Out of stock** | The availability, shown on the photo. |
+| Family, name and price | For example **VOITURES**, **Renault**, **€110.00** without tax. |
+| **Vehicle** | The stock in your vehicle. |
+| **Agency** | The stock in the agency. |
+| **Internal reference** and **External reference** | The references of the item. |
+| **Barcode** | The barcode linked to the item. **To be defined** means that there is none. A red star means that it is mandatory. |
+| **Planned for the intervention** | **Not planned** for an item that was not planned. |
+| Extra fields | The fields that your company adds. Tap the pencil to change one. |
+| **Description** | The description of the item. |
 
-| Section | Information | Description |
-| ------- | ----------- | ----------- |
-| Name and photo | Name of the item | The name of the item and its photo, or a placeholder if it has no photo. |
-| **In stock** | **In my stock** | The quantity available in your own stock, for example **0**. The label **Out of stock** is displayed when your stock is empty. |
-| **In stock** | **In agency** | The quantity available in the agency, for example **350**. |
-| **Details** | **External reference** | The reference of the item, for example **C24ABD-E34092**. |
-| **Details** | **Serial number** | The serial number of the item for this intervention. See [Scan or Enter a Serial Number](scan-a-serial-number.md). |
-| **Details** | **Family** | The family of the item, for example **Chaudière**. |
-| **Details** | **Unit price** | The price of one unit, for example **€43.99**. |
-| **Description** | | The description of the item. Scroll down to read it. |
+<figure><img src="../.gitbook/assets/nfs-mobile-items2-details-planned.png" alt="Item details with vehicle and agency stock" width="300"><figcaption><p>Stock in the vehicle and in the agency</p></figcaption></figure>
 
-At the bottom of the screen, the quantity bar shows the quantity of the item for the intervention, for example **17**. Tap the minus or the plus button to change it.
+## Link a barcode
 
-## When the intervention is not started
+1. In the **Barcode** line, tap **Associate**, or **Replace** if the item already has a barcode.
+2. Scan or type the code. See [Scan or Enter a Serial Number](scan-a-serial-number.md).
 
-Until you start the intervention, the **Details** page shows the stock and the references, but not the **Serial number** field and not the quantity bar.
+## Set the quantity
 
-<figure><img src="../.gitbook/assets/nfs-mobile-item-details-before-start.png" alt="Details page before the intervention is started" width="300"><figcaption><p>Details page before the intervention is started</p></figcaption></figure>
+1. At the bottom of the page, tap the minus or the plus button.
+2. Tap **Done** to return to the previous page.
 
-Start the intervention to scan or enter a serial number. See [Start an Intervention](start-an-intervention.md).
+<!-- REVIEW: confirm the Associate and Replace steps, and whether the Agency stock is shown only for some items. -->
 
-## Close the details
-
-To return to the **Items** page, tap the blue cross at the top right.
-
-<!-- REVIEW: confirm that the quantity bar can be used to change the quantity of the item and that the number shown is the quantity used. Confirm also how the stock In my stock and In agency are updated, and why an item with 16 in stock is still labelled Out of stock in the video. -->
-
-Your company can add **extra fields** below the **Unit price**. See [View and Edit the Extra Fields of an Item](edit-extra-item-fields.md).
+Your company can add **extra fields**. See [View and Edit the Extra Fields of an Item](edit-extra-item-fields.md).
 
 ## Related topics
 

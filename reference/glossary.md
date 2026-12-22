@@ -26,6 +26,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Avatar** | The round picture of your profile, in the **Menu** and on the dashboard. See [Change My Avatar](../menu/change-my-avatar.md). |
 | **Back office** | The web application of NFS, where planners work and where administrators set up the app. See [Mobile Configuration](../configuration/README.md). |
 | **Cancel** | To return an intervention that you started to the accepted state. See [Cancel an Intervention](../intervention/cancel-an-intervention.md). |
+| **Catalogue** | The list of products, grouped by family, from which you add items to an intervention. See [Add Items to an Intervention](../intervention/add-items-to-an-intervention.md). |
 | **Closing photo** | The photo that you take after the job, for the AI photo verification. See [Verify Your Work with AI Photo Verification](../intervention/ai-photo-verification.md). |
 | **Cluster** | A numbered circle on a map that groups the markers that are close together. See [Clustered Markers on the Maps](../main-actions/map-clustering.md). |
 | **Completed** | The status of an intervention that you finished. See [Finish an Intervention](../intervention/finish-an-intervention.md). |
@@ -83,7 +84,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Photo** | A picture that you add to an intervention or to a site. See [Add Photos and Remarks](../intervention/photos-and-remarks.md), [Draw on a Photo](../intervention/draw-on-a-photo.md) and [Add Photos to a Site](../customer-directory/add-photos-to-a-site.md). |
 | **Position** | Your current location, which you can send to your team. See [Send Your Position](../menu/coworkers/send-your-position.md). |
 | **Pre-ending validation condition** | The condition that the app checks before an intervention can be completed, for example a quantity of more than 3 for a mandatory scan. See [Scan the Mandatory Serial Numbers](../intervention/mandatory-serial-number.md). Administrators: see [Pre-ending Validation Condition Setup](../configuration/pre-ending-validation-setup.md). |
-| **Price calculation** | The calculation of the price of each item and of the total, with the tax. It starts when you tap the calculator button. See [Calculate the Price of the Items](../intervention/calculate-item-prices.md). Administrators: see [Price Calculation Setup](../configuration/price-calculation-setup.md). |
+| **Price calculation** | The price of each item and of the total, with the tax, shown in the **Result**. Open it with the receipt button of the **Items** page. See [Calculate the Price of the Items](../intervention/calculate-item-prices.md). Administrators: see [Price Calculation Setup](../configuration/price-calculation-setup.md). |
 | **Privacy mode** | A switch that stops the sharing of your position and hides the positions of your coworkers. See [Privacy Mode](../menu/coworkers/privacy-mode.md). |
 | **Quick actions** | The panel that opens when you press an intervention for a long time: call the contact, get directions, open the site or accept the intervention. See [Quick Actions on an Intervention](../main-actions/long-press-an-intervention.md). |
 | **Ready for next mission** | The message that the app shows when you are near the address of your next intervention. See [Get Suggested Interventions Near You](../main-actions/suggested-interventions.md). |
@@ -120,6 +121,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Typical week** | The hours that you usually work on each day of the week. See [Set Your Typical Week](../menu/working-hours/typical-week.md). |
 | **Unavailability** | A period when you are not available, for example a leave or a meeting. See [Unavailabilities](../menu/unavailabilities/README.md). Administrators: see [Unavailability Days Setup](../configuration/unavailability-days-setup.md). |
 | **Unknown item** | The message that the app displays when a scanned serial number does not match the pattern that your company set. See [Accept Only Valid Scan Codes](../intervention/valid-scan-codes.md). |
+| **Unplanned** | The label of an item that was not planned for the intervention. See [Add Items to an Intervention](../intervention/add-items-to-an-intervention.md). |
 | **Waiting** | The status of a new intervention that is waiting for your answer. See [Intervention](../intervention/README.md#intervention-statuses). |
 | **Week view** | The display of the calendar that shows at least five consecutive days side by side, with the free time between two interventions. See [Week View of the Calendar](../main-actions/calendar-week-view.md). |
 | **Working day** | The working hours of one day. You can add them or delete them. See [Add a Working Day](../menu/working-hours/add-a-working-day.md) and [Delete a Working Day](../menu/working-hours/delete-a-working-day.md). |
