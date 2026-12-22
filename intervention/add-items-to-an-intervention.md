@@ -38,7 +38,7 @@ The coloured label of an item tells you where you stand.
 
 1. Tap the plus button of an item to add one.
 2. Tap the minus button to remove one.
-3. Check the label of the item and the **Total price** at the top. They update as you change the quantity.
+3. Check the label of the item and the **Total price** at the top. The price is calculated automatically when you increase or decrease a quantity, so there is no calculate button to tap.
 4. When the list is correct, tap **Validate**.
 
 To see the product sheet of an item, see [View the Details of an Item](view-item-details.md). To remove an item completely, see [Remove an Item](remove-an-item.md).

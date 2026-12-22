@@ -11,6 +11,8 @@ The **Items** page can calculate a price for each item in two ways:
 * From the **product catalog**: the app multiplies the unit price of each product by its quantity.
 * From a **custom external service**: the app sends the items to a web address that your company defines, and gets the prices back. For each item, the service now returns the price without tax, the tax amount and the price with tax, and for the intervention the tax rate and the total. Before, it returned only the total.
 
+The price is calculated automatically when you increase or decrease a quantity. You don't need to start the calculation yourself. If your company has set up a calculation web address, the app uses it. If not, the prices come from the product catalog.
+
 ## Before you begin
 
 * The intervention is in progress. See [Start an Intervention](start-an-intervention.md).
@@ -25,6 +27,8 @@ The **Items** page can calculate a price for each item in two ways:
 <figure><img src="../.gitbook/assets/nfs-mobile-items2-list-status.png" alt="Items page with the total price" width="300"><figcaption><p>Items page with the total price</p></figcaption></figure>
 
 ## Calculate the price
+
+The price is already calculated. To see the detail:
 
 1. At the top right of the **Items** page, tap the receipt button.
 2. The **Result** opens. For each item, it shows the quantity, the name and the price.

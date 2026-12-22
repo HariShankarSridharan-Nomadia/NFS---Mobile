@@ -69,7 +69,7 @@ This feature needs a recent version of NFS in the back office and the latest ver
 ## Check the result in the app
 
 1. In NFS Mobile, open an intervention and tap **Items**. The product is listed with its unit price, for example **Boiler - UP ET : €50.00**.
-2. Choose a quantity, then tap the calculator button. The **Result** page shows the price. See [Calculate the Price of the Items](../intervention/calculate-item-prices.md).
+2. Choose a quantity. The price is calculated automatically. Tap the receipt button to see it in the **Result**. See [Calculate the Price of the Items](../intervention/calculate-item-prices.md).
 
 ## Related topics
 
